@@ -75,3 +75,6 @@ console.log(ans)
 // console.log(   m.indexOf("b") );
 // console.log(   m.includes("b"));
 // console.log(   m.join(""));
+
+
+// adeded senod version
