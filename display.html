@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main2
+        {
+            border: 1px solid black;
+            display: grid;
+            /* flex-direction:row; */
+            grid-template-columns: 1fr 2fr;
+            grid-template-areas: 
+            "m1 m2"
+            "m3 m4";
+        }
+        .common
+        {
+            border: 1px solid black;
+            height: 200px;
+            width: 200px;
+           
+        }
+        .one
+        {
+            display: block;
+            justify-content: center;
+        }
+        .two{
+            display: inline;
+            justify-content: center;
+        }
+         .three{
+            display: inline-block;
+            justify-content: center;
+        }
+          .four{
+            display: flex;
+            justify-content: center;
+        }
+
+        .wrap1{
+            /* flex-grow: 4; */
+            grid-area: m1;
+        }
+
+        .wrap2
+        {
+                /* flex-grow:3; */
+                grid-area: m1;
+        }
+    </style>
+</head>
+<body>
+    <!-- <div class="main">
+        <div class=" common one">block</div>
+        <div class="common two">inline</div>
+        <div class=" common three">inline-block</div>
+        <div class=" common four">flex</div>
+    </div> -->
+
+    <div class="main2">
+        <div class="common wrap1">manjuladhaa</div>
+        <div class="common wrap2">manju</div>
+        <div class="common wrap3">manjula</div>
+        <div class="common wrap4">manu</div>
+        <!-- <div class="common wrap5"></div>
+        <div class="common wrap6"></div>
+        <div class="common wrap7"></div>
+        <div class="common wrap8"></div>
+        <div class="common wrap9"></div>
+        <div class="common wrap10"></div>
+        <div class="common wrap4"></div><div class="common wrap4"></div><div class="common wrap4"></div><div class="common wrap4"></div><div class="common wrap4"></div><div class="common wrap4"></div> -->
+
+    </div>
+</body>
+</html>
