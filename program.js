@@ -78,3 +78,4 @@ console.log(ans)
 
 
 // adeded senod version
+// addede manjujla
