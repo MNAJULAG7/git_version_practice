@@ -78,3 +78,5 @@ console.log(ans)
 
 
 // adeded senod version
+
+// added third version
